@@ -16,12 +16,12 @@
     <!-- NU Logo -->
     <ImageView
         android:id="@+id/imgLogo"
-        android:layout_width="130dp"
-        android:layout_height="157dp"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
         android:adjustViewBounds="true"
         android:contentDescription="@string/logo_description"
         android:scaleType="fitCenter"
-        android:src="@drawable/nu_logo" />
+        android:src="@drawable/nu_logo_round" />
 
     <!-- Application Title -->
     <TextView
