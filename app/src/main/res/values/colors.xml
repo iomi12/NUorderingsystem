@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- National University colors -->
+    <color name="nu_navy">#FF0B1F5C</color>
+    <color name="nu_gold">#FFF2B300</color>
+    <color name="nu_gray_text">#FF6B6B6B</color>
+    <color name="nu_hint_gray">#FF9E9E9E</color>
+</resources>

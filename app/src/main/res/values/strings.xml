@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NU Ordering System</string>
+    <string name="app_title">NU Ordering System</string>
+    <string name="welcome_message">Welcome! Please login to continue.</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="button_login">LOGIN</string>
+    <string name="logo_description">National University logo</string>
+    <string name="error_empty_fields">Please enter your username and password.</string>
+    <string name="error_empty_username">Please enter your username.</string>
+    <string name="error_empty_password">Please enter your password.</string>
+    <string name="login_success">Login successful! Welcome, %1$s.</string>
+</resources>
